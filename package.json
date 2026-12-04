@@ -1,0 +1,12 @@
+{
+  "name": "youmao-content-moderation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Rule-based content moderation for community posts, comments and UGC.",
+  "engines": { "node": ">=22" },
+  "exports": "./src/index.js",
+  "bin": { "youmao-moderate": "./src/cli.js" },
+  "scripts": { "test": "node --test", "moderate": "node src/cli.js" }
+}

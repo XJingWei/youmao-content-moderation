@@ -1,0 +1,8 @@
+{
+  "terms": [
+    { "id": "mass-invites", "term": "批量进群", "decision": "review" },
+    { "id": "fictional-scam", "term": "演示返佣码", "decision": "block" }
+  ],
+  "trustedDomains": ["example.org"],
+  "reviewLinkThreshold": 2
+}
