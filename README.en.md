@@ -8,4 +8,6 @@ Requires Node.js 22+. Run `npm test` and `npm run moderate -- examples/policy.js
 
 Maintained by Youmao Community. See the companion [community feed](https://github.com/XJingWei/youmao-community-feed) and [events API](https://github.com/XJingWei/youmao-community-events-api).
 
+[Youmao product site](https://www.chongyou.info/) · [Visit the Youmao web demo](https://www.youmao.pro/) · [Product screenshots](README.md#项目截图) · [WeChat contact](README.md#项目演示)
+
 [MIT license](LICENSE)
