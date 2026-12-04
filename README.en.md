@@ -1,5 +1,7 @@
 # Youmao Content Moderation
 
+The Youmao Community product uses uni-app for its Android, iOS, WeChat Mini Program, and H5 clients, with a Java Spring Boot microservices backend.
+
 A zero-runtime-dependency Node.js rules engine and JSONL CLI for UGC moderation. Match configurable terms, review posts with multiple external links, allow trusted domains, and return machine-readable decisions and rule IDs.
 
 [中文及使用示例](README.md)
